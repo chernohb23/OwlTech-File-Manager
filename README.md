@@ -1,4 +1,4 @@
-# CS-3502 File Management System
+# OwlTech File Manager
 
 A simple JavaFX application for browsing directories, viewing/editing text files, and performing basic file operations (create, read, update, delete, rename).
 
